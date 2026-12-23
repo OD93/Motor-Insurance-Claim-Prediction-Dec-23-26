@@ -1,0 +1,5 @@
+Model,Validation PR-AUC
+Gradient Boosting,0.1111587762581081
+Random Forest,0.10537663950485264
+Decision Tree,0.10326230529103349
+Logistic Regression,0.08568966690042286

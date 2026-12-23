@@ -1,0 +1,5 @@
+Model,Best CV PR-AUC,Best Parameters
+Gradient Boosting,0.6203750888580235,"{'learning_rate': 0.03, 'max_depth': 3, 'min_samples_leaf': 5, 'min_samples_split': 2, 'n_estimators': 200}"
+Random Forest,0.10045876839853063,"{'max_depth': 10, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 200}"
+Decision Tree,0.0957568287472215,"{'max_depth': 5, 'min_samples_leaf': 1, 'min_samples_split': 10}"
+Logistic Regression,0.09134422436711268,"{'C': 0.1, 'penalty': 'l2', 'solver': 'lbfgs'}"

@@ -1,0 +1,5 @@
+Model,TN,FP,FN,TP
+Logistic Regression,6262,4707,340,410
+Decision Tree,10292,677,696,54
+Random Forest,10528,441,714,36
+Gradient Boosting,6141,4828,252,498
